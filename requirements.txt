@@ -1,0 +1,2 @@
+# Zero external dependencies required.
+# transactional-cow-sandbox runs solely on the Python 3.10+ standard library.
