@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="668" viewBox="0 0 960 668" role="img" aria-labelledby="title description">
+  <title id="title">A transaction checks policy before writing, then either commits or restores its preimage and records an audit event.</title>
+  <desc id="description">A policy denial goes directly to the audit log. For an allowed transaction, save the original state and check the exit code, timeout and postconditions after execution. Keep passing changes or restore the original state on failure. Every outcome adds a hash-linked audit entry.</desc>
+  <defs>
+    <style>
+      svg { --bg:#f8fafc; --frame:#cbd8e6; --fg:#152d48; --sub:#3b536b; --line:#59708b; --card:#fff; --end:#152d48; --on:#fff }
+      .green {color:#00786d} .blue {color:#2a5bc0} .amber {color:#b64d18} .violet {color:#6b51b8}
+      .neutral {color:var(--line)} .ink {color:var(--end)}
+      .page {fill:var(--bg)} .outline {stroke:var(--frame);stroke-width:2}
+      .line,.glyph {fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+      .return {stroke-dasharray:7 7}
+      .box {fill:var(--card);stroke:currentColor;stroke-opacity:.48;stroke-width:1.8}
+      .well {fill:currentColor;fill-opacity:.1}
+      text {font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-weight:650;fill:var(--fg)}
+      .main,.title,.mini {letter-spacing:-.3px} .body {font-weight:400;fill:var(--sub)}
+      .tag,.mini {fill:currentColor} .ink .box {fill:var(--end);stroke:none}
+      .ink text {fill:var(--on)} .ink .well {fill:var(--on);fill-opacity:.13} .ink use {color:var(--on)}
+      @media (prefers-color-scheme:dark) {
+        svg {--bg:#101b2a; --frame:#334960; --fg:#f1f5fc; --sub:#c0cfe2; --line:#abbfd7; --card:#1a2b41; --end:#dceaff; --on:#10213a}
+        .green {color:#5ddccb} .blue {color:#94bbff} .amber {color:#ffaf7c} .violet {color:#c2affe}
+      }
+    </style>
+    <g id="shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
+    <g id="db" class="glyph"><ellipse cx="24" cy="10" rx="17" ry="6"/><path d="M7 10v28c0 8 34 8 34 0V10M7 24c0 8 34 8 34 0"/></g>
+    <g id="play" class="glyph"><circle cx="24" cy="24" r="20"/><path d="M19 14v20l15-10z"/></g>
+    <g id="check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="loop" class="glyph"><path d="M5 20a19 19 0 0 1 35-7l2 4m0-12v12H30m13 11a19 19 0 0 1-35 7l-2-4m0 12V31h12"/></g>
+    <g id="list" class="glyph"><path d="m4 10 4 4 7-8m5 4h24M4 24l4 4 7-8m5 4h24M4 38l4 4 7-8m5 4h24"/></g>
+  </defs>
+  <rect class="page outline" x="1" y="1" width="958" height="666" rx="24"/>
+  <g class="neutral"><path d="M480 115V149" class="line"/><path d="M474 145h12l-6 10Z" fill="currentColor"/></g>
+  <g class="neutral"><path d="M480 247V281" class="line"/><path d="M474 277h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M480 379V388q0 10 -10 10H278q-10 0 -10 10V413" class="line"/><path d="M262 409h12l-6 10Z" fill="currentColor"/></g>
+  <g class="amber"><path d="M480 379V388q0 10 10 10H682q10 0 10 10V413" class="line"/><path d="M686 409h12l-6 10Z" fill="currentColor"/></g>
+  <g class="green"><path d="M268 511V520q0 10 10 10H470q10 0 10 10V545" class="line"/><path d="M474 541h12l-6 10Z" fill="currentColor"/></g>
+  <g class="amber"><path d="M692 511V520q0 10 -10 10H490q-10 0 -10 10V545" class="line"/><path d="M474 541h12l-6 10Z" fill="currentColor"/></g>
+  <g class="amber"><path d="M160 70H48q-15 0 -15 15V583q0 15 15 15H152" class="line return"/><path d="M148 592v12l11 -6Z" fill="currentColor"/><g transform="translate(33 334) rotate(-90)"><rect class="page" x="-119.39999999999999" y="-14" width="238.79999999999998" height="28" rx="10"/><text x="0" y="6" class="tag" font-size="17" >Denied before execution</text></g></g>
+  <g class="ink"><rect class="box" x="162" y="26" width="636" height="88" rx="34"/><circle class="well" cx="208" cy="70" r="27"/><use xlink:href="#shield" transform="translate(191 53) scale(0.71)"/><text x="511" y="66" class="main" font-size="25" >Check the transaction policy</text><text x="511" y="92" class="body" font-size="19" >Deny disallowed operations before execution.</text></g>
+  <g class="green"><rect class="box" x="128" y="158" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="202" r="27"/><use xlink:href="#db" transform="translate(157 185) scale(0.71)"/><text x="511" y="198" class="title" font-size="23" >Save the preimage</text><text x="511" y="224" class="body" font-size="19" >Capture the state needed for recovery.</text></g>
+  <g class="violet"><rect class="box" x="128" y="290" width="704" height="88" rx="16"/><circle class="well" cx="174" cy="334" r="27"/><use xlink:href="#play" transform="translate(157 317) scale(0.71)"/><text x="511" y="330" class="title" font-size="23" >Execute and verify</text><text x="511" y="356" class="body" font-size="19" >Check the exit code, timeout and postconditions.</text></g>
+  <g class="green"><rect class="box" x="72" y="422" width="392" height="88" rx="16"/><circle class="well" cx="118" cy="466" r="27"/><use xlink:href="#check" transform="translate(101 449) scale(0.71)"/><text x="299" y="462" class="title" font-size="23" >Commit</text><text x="299" y="488" class="body" font-size="17.6" >Keep changes when all checks pass.</text></g>
+  <g class="amber"><rect class="box" x="496" y="422" width="392" height="88" rx="16"/><circle class="well" cx="542" cy="466" r="27"/><use xlink:href="#loop" transform="translate(525 449) scale(0.71)"/><text x="723" y="462" class="title" font-size="23" >Roll back</text><text x="723" y="488" class="body" font-size="18.2" >Restore the saved state on failure.</text></g>
+  <g class="ink"><rect class="box" x="162" y="554" width="636" height="88" rx="34"/><circle class="well" cx="208" cy="598" r="27"/><use xlink:href="#list" transform="translate(191 581) scale(0.71)"/><text x="511" y="594" class="main" font-size="25" >Append a hash-linked audit entry</text><text x="511" y="620" class="body" font-size="19" >Record the denied, committed or rolled-back outcome.</text></g>
+</svg>

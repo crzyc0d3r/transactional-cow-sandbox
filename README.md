@@ -23,18 +23,7 @@ Inspired by research on safe autonomous command execution and transactional work
 
 ## Transaction Lifecycle
 
-```mermaid
-flowchart LR
-    A["begin_tx()"] --> B["intercept_policy()"]
-    B -->|"DENY"| D["Record DENIED Audit Entry"]
-    B -->|"ALLOW / SANDBOX_TX"| C["snapshot_preimage()"]
-    C --> E["execute()"]
-    E --> F["verify()"]
-    F -->|"Exit 0 & Post-Checks Pass"| G["commit()"]
-    F -->|"Non-Zero / Timeout / Verifier Fail"| H["rollback()"]
-    G --> I["Append Hash-Chained Audit Ledger"]
-    H --> I
-```
+![A transaction checks policy before writing, then either commits or restores its preimage and records an audit event.](docs/architecture.svg)
 
 ## CODE MAP
 
